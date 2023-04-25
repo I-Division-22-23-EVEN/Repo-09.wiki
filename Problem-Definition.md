@@ -48,6 +48,7 @@ There is need to design and develop the mechanical counter machine to show the n
 
 ## Establish Functions
 |Sl.No|Functions|
+|--|--|
 |1|Machine counts|
 |2|Machines starts and stops|
 |3|Machine indications|
