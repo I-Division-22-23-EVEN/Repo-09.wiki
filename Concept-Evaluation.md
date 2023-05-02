@@ -11,7 +11,7 @@
 
 ## Task-2: Write Pugh Chart for the 4 alternatives design shown in figures
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|-|-|-|-|-|
+|-----------------|-------|--------|-|-|
 |Build Quality|6|+|Datum|-|-|
 |Digit Style|2|0|Datum|0|0|
 |Single digit display|1|0|Datum|-|0|
